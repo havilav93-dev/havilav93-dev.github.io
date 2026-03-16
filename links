@@ -1,0 +1,8 @@
+<div class="links">
+  <a class="btn" href="https://twitter.com/Havilav93" target="_blank" rel="noopener">Twitter</a>
+  <a class="btn" href="https://instagram.com/Havilav93" target="_blank" rel="noopener">Instagram</a>
+  <a class="btn" href="https://yourwebsite.com" target="_blank" rel="noopener">Website</a>
+  <a class="btn" href="mailto:Havilav93@gmail.com">Email</a>
+</div>
+
+<footer class="footer">© 2026 Henry</footer>
